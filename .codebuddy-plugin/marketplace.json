@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "plugins": [
+    {
+      "name": "contract-reminder",
+      "displayName": "合同到期提醒系统",
+      "description": "完整的合同到期自动提醒系统。支持Excel合同台账导入、智能去重、可视化Web管理界面，通过邮件（SMTP）和企业微信应用消息双渠道自动推送到期提醒。适合酒店、地产等需要管理大量供应商合同的企业团队。",
+      "version": "1.0.0",
+      "author": "samzhuzhu",
+      "license": "MIT",
+      "tags": ["合同管理", "到期提醒", "企业微信", "邮件通知", "Excel导入"],
+      "source": {
+        "source": "github",
+        "repo": "samzhuzhu/contract-reminder-skill"
+      },
+      "homepage": "https://github.com/samzhuzhu/contract-reminder-skill",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/samzhuzhu/contract-reminder-skill.git"
+      },
+      "engines": {
+        "workbuddy": ">=1.0.0"
+      }
+    }
+  ]
+}
